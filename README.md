@@ -13,7 +13,6 @@
 
 ### About me:
 - 👨‍🎓 I study at Kazan (Volga Region) Federal University, specializing in software engineering
-- 🌱 I’m currently learning RabbitMQ
 - 🌍 I speak English and Russian
 - 🤔 I’m looking for help with finding a place to work =)
 
