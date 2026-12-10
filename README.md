@@ -1,6 +1,6 @@
 <div id="header" align="center">
   <h1>Hello everyone, I'm Ilya.</h1>
-  <h3>Java Backend Developer from Kazan, Russian Federation</h3>
+  <h3>Java Backend Developer | Kazan, Russia</h3>
 </div>
 
 <div id="socials" align="center">
