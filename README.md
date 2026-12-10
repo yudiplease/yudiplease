@@ -10,22 +10,23 @@
 </div>
 
 ### About me:
-- 👨‍🎓 I study at Kazan (Volga Region) Federal University, specializing in software engineering
-- 🌍 I speak English and Russian
-- 🤔 I’m looking for help with finding a place to work =)
+- 👨‍🎓 Software Engineering graduate at Kazan Federal University (ITIS), currently pursuing a Master's degree.
+- 🤔 Interested in backend development, distributed systems and database design.
 
 
-### I'm using these languages and technologies:
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" title="java" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" title="docker" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" title="spring" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg" title="postgres" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="figma" height="40" width="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="github" height="40" width="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-plain.svg" title="gradle" height="40" width="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetbrains/jetbrains-original.svg" title="jetbrains" height="40" width="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" title="gitbash" height="40" width="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="git" height="40" width="40"/>&nbsp;
+### Tech Stack:
+* Languages: Java, Go
+* Backend: Spring Boot, Spring Framework, Hibernate, REST API
+* Databases: PostgreSQL, Redis, MongoDB
+* Messaging: Apache Kafka, RabbitMQ
+* Tools: Docker, Git, Maven, Gradle
+
+### Education
+* KFU ITIS - MSc in Software Engineering, 2026-2028
+* KFU ITIS - BSc in Software Engineering, 2022-2026
+* Technocracy - Agona Java Development Program, 2023
+
+Open to Junior Java Backend Developer opportunities.
 
 ### My statistics
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yudiplease&theme=dark)&nbsp;
