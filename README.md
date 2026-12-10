@@ -4,6 +4,7 @@
 </div>
 
 <div id="socials" align="center">
+  
 [![TG](https://shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kalambal)
 [![VK](https://img.shields.io/badge/Vkontakte-blue?style=for-the-badge&logo=Vk&logoColor=white)](https://vk.com/darkhaunt)
 </div>
